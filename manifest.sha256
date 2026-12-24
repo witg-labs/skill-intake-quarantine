@@ -1,8 +1,8 @@
 # skill-intake-quarantine manifest
-# admitted: 2026-12-24T02:19:46Z
+# admitted: 2026-12-24T02:30:36Z
 # source: https://github.com/witg-labs/skill-intake-quarantine
-# commit: ab137bf7eff7450e11bea57954d0750270a88e25
+# commit: 76784dfcfacd02a8deb2c9b3ad2509e848e49738
 0cfaecc1c195fcc785427b4dbc4b84cf9ebc637c2f82da7f2b0b8618b06ca200  LICENSE
+0f5a3a8dda63c622808124abfe5870ae5ffb0d7082899c3dba180cb3a7d0005d  README.md
 dbe63708d77da326804715e6282682d6762e1aa29c143b5a89f220625ebd2b41  SKILL.md
-ef5fedff5919b6f746f1c1ab72d2711bc2b3c051b53ec134581ff056cdd64814  README.md
 f270d8efcfe270d63629fc723e407f1acc585952e96e1fd555871750e0b3fdfb  scripts/scan_skill.py
