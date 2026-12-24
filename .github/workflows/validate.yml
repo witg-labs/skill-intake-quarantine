@@ -1,0 +1,25 @@
+# Skill Intake Quarantine validation: manifest integrity, run on push and PR.
+# This repo's own content scan fails by design (SKILL.md names the indicators
+# it hunts), so the gate is the manifest verify, the repo's integrity anchor.
+
+name: Validate Skill Intake Quarantine
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  gates:
+    name: Manifest Verify
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Verify manifest (scripts/scan_skill.py --verify)
+        run: python3 scripts/scan_skill.py . --verify
