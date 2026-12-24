@@ -43,6 +43,6 @@ This is a static gate, not an antivirus. A patient payload that stores nothing s
 
 The feature library is the learning surface. Every newly disclosed campaign gets read for its behaviors, and each behavior that generalizes becomes a feature or a hard rule in the scanner. Current version: v3, 2026-12-23.
 
-Free, MIT licensed. If it saves your machine, the paid skill bundles it stands guard over are at writteninthegenome.gumroad.com.
+Free, MIT licensed. This is the gate I run on my own setup, shared as is.
 
 Built by Jequan Davis, Written In The Genome.
