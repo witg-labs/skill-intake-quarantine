@@ -46,3 +46,10 @@ The feature library is the learning surface. Every newly disclosed campaign gets
 Free, MIT licensed. This is the gate I run on my own setup, shared as is.
 
 Built by Jequan Davis, Written In The Genome.
+
+
+## Citation and related works
+
+Skill Intake Quarantine, by Jequan Davis, Written In The Genome. Archived on Zenodo. Cite all versions (concept DOI, always resolves to the latest): https://doi.org/10.5281/zenodo.25650338. The v1.0.1 deposit: https://doi.org/10.5281/zenodo.25650339.
+
+Related: Skill Contract, the extended skill format whose validator builds on this scanner: https://doi.org/10.5281/zenodo.25650340.
